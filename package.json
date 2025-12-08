@@ -12,7 +12,6 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "homepage": "https://3adel-sw.github.io/Task-Front",
     "@fortawesome/fontawesome-free": "^7.1.0",
     "axios": "^1.13.2",
     "bootstrap": "^5.3.8",
